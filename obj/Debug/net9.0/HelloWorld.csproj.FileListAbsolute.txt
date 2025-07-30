@@ -1,0 +1,14 @@
+D:\Artur 2DS noite\HelloWorld\bin\Debug\net9.0\HelloWorld.exe
+D:\Artur 2DS noite\HelloWorld\bin\Debug\net9.0\HelloWorld.deps.json
+D:\Artur 2DS noite\HelloWorld\bin\Debug\net9.0\HelloWorld.runtimeconfig.json
+D:\Artur 2DS noite\HelloWorld\bin\Debug\net9.0\HelloWorld.dll
+D:\Artur 2DS noite\HelloWorld\bin\Debug\net9.0\HelloWorld.pdb
+D:\Artur 2DS noite\HelloWorld\obj\Debug\net9.0\HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+D:\Artur 2DS noite\HelloWorld\obj\Debug\net9.0\HelloWorld.AssemblyInfoInputs.cache
+D:\Artur 2DS noite\HelloWorld\obj\Debug\net9.0\HelloWorld.AssemblyInfo.cs
+D:\Artur 2DS noite\HelloWorld\obj\Debug\net9.0\HelloWorld.csproj.CoreCompileInputs.cache
+D:\Artur 2DS noite\HelloWorld\obj\Debug\net9.0\HelloWorld.dll
+D:\Artur 2DS noite\HelloWorld\obj\Debug\net9.0\refint\HelloWorld.dll
+D:\Artur 2DS noite\HelloWorld\obj\Debug\net9.0\HelloWorld.pdb
+D:\Artur 2DS noite\HelloWorld\obj\Debug\net9.0\HelloWorld.genruntimeconfig.cache
+D:\Artur 2DS noite\HelloWorld\obj\Debug\net9.0\ref\HelloWorld.dll
